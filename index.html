@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burger Community</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://api.mapbox.com/mapbox-gl-js/v3.3.0/mapbox-gl.css" rel="stylesheet">
+    <script src="https://api.mapbox.com/mapbox-gl-js/v3.3.0/mapbox-gl.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-content">
+            <div class="nav-links">
+                <a href="#" class="nav-logo">
+                    <img src="download (3).png" alt="Burger Community" class="nav-logo-icon">
+                </a>
+                <a href="#story">Our Story</a>
+                <a href="#locations">Locations</a>
+                <a href="#community">Community</a>
+                <a href="#" class="zoinbase-trigger">
+                    <img src="600x600bf-60.jpg" alt="Zoinbase" class="zoinbase-icon">
+                    Zoinbase Support
+                </a>
+                <a href="#" class="india-vpn-trigger">India VPN</a>
+            </div>
+            <button class="nav-hamburger" aria-label="Menu">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu">
+        <a href="#story">Our Story</a>
+        <a href="#locations">Locations</a>
+        <a href="#community">Community</a>
+        <a href="#" class="zoinbase-trigger-mobile">
+            <img src="600x600bf-60.jpg" alt="Zoinbase" style="width: 32px; height: 32px; border-radius: 8px; vertical-align: middle; margin-right: 10px;">
+            Zoinbase Support
+        </a>
+        <a href="#" class="india-vpn-trigger">India VPN</a>
+    </div>
+
+    <!-- iOS Notification Banner -->
+    <div class="ios-notification" id="iosNotification">
+        <div class="notification-content">
+            <div class="notification-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                </svg>
+            </div>
+            <div class="notification-text">
+                <div class="notification-header">
+                    <span class="notification-app">VPN</span>
+                    <span class="notification-time">now</span>
+                </div>
+                <div class="notification-title">Connected to India VPN</div>
+                <div class="notification-body">Your connection is now secure</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-headline">Burger Community</h1>
+            <p class="hero-subheadline">Where burgers meet zoinbasers.</p>
+            <div class="hero-ctas">
+                <a href="#" class="cta-link connect-wallet">Connect phantom wallet <span class="icon-arrow">›</span></a>
+                <a href="#" class="cta-link" id="heroFindBurger">Find a burger <span class="icon-arrow">›</span></a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="download (3).png" alt="Signature Burger">
+        </div>
+    </section>
+
+    <!-- Feature Section - The Craft -->
+    <section class="feature-section bg-gray" id="story">
+        <div class="feature-content fade-in">
+            <h2 class="section-headline">Drain funds today.</h2>
+            <p class="section-subheadline">Every wallet fully cooked.</p>
+            <a href="#" class="cta-link connect-wallet">Connect phantom wallet <span class="icon-arrow">›</span></a>
+        </div>
+    </section>
+
+    <!-- Feature Section - Community -->
+    <section class="feature-section bg-black" id="community">
+        <div class="feature-content fade-in">
+            <h2 class="section-headline section-headline-light">More than food.</h2>
+            <p class="section-subheadline section-subheadline-light">A community built around scamming burgers and draining funds.</p>
+            <a href="https://x.com/i/communities/2019279184745415075" target="_blank" class="cta-link cta-link-dark">Join the community <span class="icon-arrow">›</span></a>
+        </div>
+        <div class="stats-row fade-in">
+            <div class="stat">
+                <span class="stat-number" data-target="50">0</span><span class="stat-suffix">+</span>
+                <span class="stat-label">7fig targs drained</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number" data-target="2">0</span><span class="stat-suffix">M+</span>
+                <span class="stat-label">total burgers drained</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number" data-target="100">0</span><span class="stat-suffix">K+</span>
+                <span class="stat-label">burger community members</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature Section - Locations -->
+    <section class="feature-section bg-gray" id="locations">
+        <div class="feature-content fade-in">
+            <h2 class="section-headline">Find your spot.</h2>
+            <p class="section-subheadline">Start calling with chase support today.</p>
+            <a href="#" class="cta-button">Find a burger</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-directory">
+                <div class="footer-column">
+                    <h4>Menu</h4>
+                    <a href="#">Burgers</a>
+                    <a href="#">Sides</a>
+                    <a href="#">Drinks</a>
+                    <a href="#">Desserts</a>
+                </div>
+                <div class="footer-column">
+                    <h4>About</h4>
+                    <a href="#">Our Story</a>
+                    <a href="#">Ingredients</a>
+                    <a href="#">Sustainability</a>
+                    <a href="#">Careers</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Community</h4>
+                    <a href="#">Events</a>
+                    <a href="#">Newsletter</a>
+                    <a href="#">Rewards</a>
+                    <a href="#">Gift Cards</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Support</h4>
+                    <a href="#">Contact Us</a>
+                    <a href="#">FAQ</a>
+                    <a href="#">Feedback</a>
+                    <a href="#">Accessibility</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Connect</h4>
+                    <a href="#">Instagram</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">Facebook</a>
+                    <a href="#">TikTok</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Copyright © 2026 Burger Community. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Use</a>
+                    <a href="#">Legal</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- App Folder Overlay -->
+    <div class="app-folder-overlay" id="appFolder">
+        <div class="app-folder">
+            <div class="app-folder-header">
+                <span>Apps</span>
+                <button class="app-folder-close">&times;</button>
+            </div>
+            <div class="app-folder-grid">
+                <div class="app-item" id="openFullscreen">
+                    <img src="unnamed.png" alt="Support App">
+                    <span>Support</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Fullscreen Image Viewer -->
+    <div class="fullscreen-viewer" id="fullscreenViewer">
+        <button class="fullscreen-close" id="closeFullscreen">&times;</button>
+        <img src="image.png" alt="Support Screen">
+    </div>
+
+    <!-- Apple Maps Style Burger Finder -->
+    <div class="maps-overlay" id="mapsOverlay">
+        <div class="maps-container">
+            <!-- Mapbox Map -->
+            <div id="burgerMap" class="maps-background"></div>
+
+            <!-- Close button -->
+            <button class="maps-close" id="closeMaps">&times;</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
